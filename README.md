@@ -1,6 +1,13 @@
 <div align="center">
   <img src="mark.png" width="92" alt="Эмблема Valheim Editor">
   <h1>Valheim Editor</h1>
+
+<p align="center">
+  <a href="https://github.com/iGGHHFFI/ValheimEditor/releases/latest/download/ValheimEditor.exe">
+    <img src="https://img.shields.io/badge/⬇_СКАЧАТЬ_VALHEIM_EDITOR-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Скачать Valheim Editor">
+  </a>
+</p>
+
   <p><strong>Редактор персонажей и инвентаря Valheim для Windows</strong></p>
   <p>Русский интерфейс · Без установки · Работает офлайн</p>
 </div>
